@@ -59,6 +59,7 @@ namespace FirmwareProviderAPI
             await CheckForUpdateFumo("SM-R630");
             await CheckForUpdateFumo("SM-R540");
             await CheckForUpdateFumo("SM-R640");
+            await CheckForUpdateFumo("SM-U600");
             
             await CheckForUpdateFumo("SM-R420");
             // Buds Core firmware is not published for KOO, only for regions such as ZTO, INU, XME and MXO

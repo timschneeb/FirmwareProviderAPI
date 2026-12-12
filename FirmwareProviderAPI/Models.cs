@@ -31,6 +31,8 @@ namespace FirmwareProviderAPI
         [Description("Galaxy Buds4")]
         Buds4,
         [Description("Galaxy Buds4 Pro")]
-        Buds4Pro
+        Buds4Pro,
+        [Description("Galaxy Buds On")]
+        BudsOn
     }
 }
