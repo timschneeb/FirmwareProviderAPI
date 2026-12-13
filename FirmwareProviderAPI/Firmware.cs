@@ -86,6 +86,7 @@ namespace FirmwareProviderAPI
                 "R640" => Models.Buds4Pro,
                 "R420" => Models.Buds3Fe,
                 "R410" => Models.BudsCore,
+                "U600" => Models.BudsOn,
                 _ => Models.Unknown
             };
         }
